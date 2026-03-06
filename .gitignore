@@ -1,0 +1,12 @@
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.doccache
+*.suo
+.vs/
+.idea/
+.vscode/
+*.swp
+*.bak
+*.log
